@@ -9,7 +9,7 @@ export function CareersPage() {
     <div className="ps ps-about-page ps-lab-page ps-careers">
       <section className="ps-about-hero ps-about-hero--with-lead">
         <div className="ps-about-hero__copy">
-          <p className="ps-kicker">Careers</p>
+          <p className="ps-kicker">Join Us</p>
           <h1>Join the Institute</h1>
           <p className="ps-about-hero__lead">We are actively hiring for the following roles</p>
         </div>
